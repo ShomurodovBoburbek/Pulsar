@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Pulsar Star</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pulsar.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div id="ui">
+        <div class="stats">
+            <div class="stat"><span class="label">Rotation Period</span><span class="value">89.33 ms</span></div>
+            <div class="stat"><span class="label">Magnetic Field</span><span class="value">3.4 × 10<sup>12</sup> G</span></div>
+            <div class="stat"><span class="label">Distance</span><span class="value">936 ly</span></div>
+        </div>
+    </div>
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="pulsar.js"></script>
+</body>
+</html>
